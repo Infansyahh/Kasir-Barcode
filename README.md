@@ -1,2 +1,2 @@
 # Kasir-Barcode
-Gatau apaan
+Website Kasir dengan Scan Barcode Barang
